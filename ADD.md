@@ -5,7 +5,7 @@ Science fact of the day is an app that gives users a new scientific fact every d
 This app is targeting kids who have not taken a serious science course before, but are interested in the field.
 
 ##Technical
-###Eternal Services
+###External Services
 Parse API, Realm API, Facebook API
 
 ###Screens
