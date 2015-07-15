@@ -27,18 +27,19 @@ Similar Apps: SAT QOTD
 
 ##MVP Milestones
 Week 4:
--Fix so that Facts can be multiple lines
+-Fix so that Facts can be multiple lines - **Done**
 -Create a fail safe so that if I make a typo on Parse, there will still be a fact of the day i.e. create a default fotd and make sure the app won't crash if there is no fotd on parse or if there are more than one fotds on parse
 -clean up code
 -add 10 fotds onto parse
 -work on logo design
--create pop up menu that allows user to navigate between screens
+-create pop up menu that allows user to navigate between screens - **Done**
 
 Week 5:
 -Work with realm to store recent fotds onto phone
 -User should be able to open up the facts of the week screen and see facts from the past 7 days
 -add 10 more fotds to parse
 -work on graphics designs
+-add an error handler
 
 Week 6:
 -Add a settings button to the info screen
