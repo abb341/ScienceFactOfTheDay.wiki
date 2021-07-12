@@ -56,4 +56,4 @@ Week 7:
 Week 8:
 -Work on graphics designs
 -Fix remaining memory issues
--Publish to app store
+-Publish to app stor
